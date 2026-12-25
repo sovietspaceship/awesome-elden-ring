@@ -11,8 +11,8 @@ Curated list of community resources and tools for Elden Ring (1.10)
 
 ## Calculators
 
--   [Elden Ring Calculator](https://eldenringcalculator.com/) Free browser-based build planner, weapon AR, rune cost, starting class and equip load calculators
 -   [Cryptid Tracker's Attack Rating Calculator](https://docs.google.com/spreadsheets/d/1q8GBymIayKbQivML-k8yCzUSYGm8YWSFGetIH8mDrbQ/edit#gid=355878972) Standalone attack calculator
+-   [Elden Ring Calculator](https://eldenringcalculator.com/) Free browser-based build planner, weapon AR, rune cost, starting class and equip load calculators
 -   [Fall Damage Calculator](https://docs.google.com/spreadsheets/d/13i-trk7eewj15mjvmOcBWWmFsRNcuhncCV7jzD_Rh_o/copy)
 -   [mugenmonkey's Starting Class Optimizer](https://mugenmonkey.com/eldenring) Find optimal starting class for your target stats
 -   [SleepMoover's Poise Optimiser](https://docs.google.com/spreadsheets/d/1pQsSPWTfKk8qxKld0l7ZEzdg8whp0orHFYAwnzb4-hI/edit#gid=1465151196)
