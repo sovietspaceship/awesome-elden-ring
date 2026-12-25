@@ -8,9 +8,9 @@ Curated list of community resources and tools for Elden Ring (1.10)
 -   [Emilia's Build & Inventory Tool](https://er-inventory.nyasu.business) Web-based build and inventory planner
 -   [eip's Build Planner](https://eip.gg/elden-ring/build-planner/) Simple web-based build planner
 -   [bobby's Random Build Generator](https://erbg.vercel.app) ([Contributors welcome](https://github.com/bobby-rust/erbg)) Web-based random build generator
-- [EldenRingBuild's Build Planner](https://eldenringbuild.com/build-planner/) Web-based build planner and calculators for Patch 1.17.2, with 479 weapons and 208 bosses.
+-   [EldenRingBuild's Build Planner](https://eldenringbuild.com/build-planner/) Web-based build planner and calculators for Patch 1.17.2, with 479 weapons and 208 bosses.
 
- ## Calculators
+## Calculators
 
 -   [Cryptid Tracker's Attack Rating Calculator](https://docs.google.com/spreadsheets/d/1q8GBymIayKbQivML-k8yCzUSYGm8YWSFGetIH8mDrbQ/edit#gid=355878972) Standalone attack calculator
 -   [Fall Damage Calculator](https://docs.google.com/spreadsheets/d/13i-trk7eewj15mjvmOcBWWmFsRNcuhncCV7jzD_Rh_o/copy)
